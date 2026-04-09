@@ -6,7 +6,7 @@ const VideoBanner = () => {
       <div className="max-w-7xl mx-auto px-4">
         <div className="relative rounded-2xl overflow-hidden group cursor-pointer">
           <img
-            src="https://images.unsplash.com/photo-1486427944544-d2c246c4d3b5?w=1400&h=400&fit=crop"
+            src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=1400&h=400&fit=crop"
             alt="Bakingo promotional video"
             className="w-full h-[200px] sm:h-[280px] md:h-[350px] object-cover group-hover:scale-105 transition-transform duration-700"
           />

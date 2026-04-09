@@ -1,3 +1,3 @@
-# Welcome to your Lovable project
+# Sweet UI Replica
 
-TODO: Document your project here
+A React-based UI replica of a sweet/cake ordering website, built with Vite, TypeScript, Tailwind CSS, and shadcn/ui components.

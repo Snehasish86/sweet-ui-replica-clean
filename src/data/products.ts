@@ -27,16 +27,16 @@ export const categories = [
   { name: "CLASSIC", image: "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=200&h=200&fit=crop" },
   { name: "GOURMET", image: "https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?w=200&h=200&fit=crop" },
   { name: "DESIGNER", image: "https://images.unsplash.com/photo-1535254973040-607b474cb50d?w=200&h=200&fit=crop" },
-  { name: "PHOTO CAKES", image: "https://images.unsplash.com/photo-1558301211-0d8c8ddee5a8?w=200&h=200&fit=crop" },
+  { name: "PHOTO CAKES", image: "https://images.unsplash.com/photo-1586788680434-30d324b2d46f?w=200&h=200&fit=crop" },
   { name: "Desserts", image: "https://images.unsplash.com/photo-1551024506-0bccd828d307?w=200&h=200&fit=crop" },
-  { name: "Hampers", image: "https://images.unsplash.com/photo-1549312142-d608f28d9b29?w=200&h=200&fit=crop" },
+  { name: "Hampers", image: "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=200&h=200&fit=crop" },
 ];
 
 export const instagramImages = [
   "https://images.unsplash.com/photo-1562440499-64c9a111f713?w=300&h=300&fit=crop",
   "https://images.unsplash.com/photo-1587668178277-295251f900ce?w=300&h=300&fit=crop",
   "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=300&h=300&fit=crop",
-  "https://images.unsplash.com/photo-1558301211-0d8c8ddee5a8?w=300&h=300&fit=crop",
+  "https://images.unsplash.com/photo-1551024506-0bccd828d307?w=300&h=300&fit=crop",
   "https://images.unsplash.com/photo-1586788680434-30d324b2d46f?w=300&h=300&fit=crop",
   "https://images.unsplash.com/photo-1551879400-111a9087cd86?w=300&h=300&fit=crop",
   "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=300&h=300&fit=crop",
